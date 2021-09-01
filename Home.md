@@ -1,81 +1,11 @@
 # Sommaire
 
 [I.Introduction 3](#_Toc79094868)
-
-[1)Problématique 3](#_Toc79094869)
-
-[2)Présentation du jeu de données 3](#_Toc79094870)
-
-[3)Environnement de développement 3](#_Toc79094871)
-
 [II.Modélisation/Notebook 4](#_Toc79094872)
-
-[1)Notebook fourni 4](#_Toc79094873)
-
-[2)Adaptation du notebook à la problématique 4](#_Toc79094874)
-
 [III.API 5](#_Toc79094875)
-
-[1)Choix de FastAPI 5](#_Toc79094876)
-
-[2)Description de l&#39;API 5](#_Toc79094877)
-
-[3)Description de la classe ModelFromFiles 5](#_Toc79094878)
-
-[4)Utilisation d&#39;un type Enum 6](#_Toc79094879)
-
 [IV.Test de l API 6](#_Toc79094880)
-
-[1)Description 6](#_Toc79094881)
-
-[2)Tests effectués 7](#_Toc79094882)
-
-[3)Résultats du test 8](#_Toc79094883)
-
 [V.Docker 8](#_Toc79094884)
-
-[1)Docker de l&#39;API 8](#_Toc79094885)
-
-[a.Source 8](#_Toc79094886)
-
-[b.Commandes 9](#_Toc79094887)
-
-[2)Docker du script de test 9](#_Toc79094888)
-
-[a.Source 9](#_Toc79094889)
-
-[b.Commandes 10](#_Toc79094890)
-
-[3)Docker Compose 10](#_Toc79094891)
-
 [VI.K8S 11](#_Toc79094892)
-
-[1)Deployment 11](#_Toc79094893)
-
-[c.Présentation 11](#_Toc79094894)
-
-[d.Source 11](#_Toc79094895)
-
-[e.Commandes 11](#_Toc79094896)
-
-[2)Service 12](#_Toc79094897)
-
-[a.Présentation 12](#_Toc79094898)
-
-[b.Source 12](#_Toc79094899)
-
-[c.Commandes 12](#_Toc79094900)
-
-[3)Ingress 13](#_Toc79094901)
-
-[a.Présentation 13](#_Toc79094902)
-
-[b.Source 13](#_Toc79094903)
-
-[c.Commandes 13](#_Toc79094904)
-
-[4)Accès 13](#_Toc79094905)
-
 [VII.Conclusion 13](#_Toc79094906)
 
 1.
